@@ -1,0 +1,9 @@
+{
+  "name": "bagelsmp-bot",
+  "version": "1.0.0",
+  "description": "BagelsMP bot connection test",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
